@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>兩位數加減乘除遊戲</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Microsoft JhengHei','PingFang TC',sans-serif;min-height:100vh;background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);color:#fff;padding:40px 20px}
+.wrap{max-width:860px;margin:0 auto}
+.hero{text-align:center;margin-bottom:40px}
+.hero h1{font-size:40px;margin-bottom:8px;background:linear-gradient(90deg,#f7971e,#ffd200,#00d2ff,#3a7bd5);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:rgba(255,255,255,0.5);font-size:15px;line-height:1.8}
+.id{display:inline-block;margin-top:12px;padding:5px 18px;border-radius:20px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);font-size:13px;color:rgba(255,255,255,0.6);letter-spacing:1px}
+.games{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;margin-bottom:44px}
+.game{background:rgba(255,255,255,0.05);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:32px 24px;text-align:center;transition:transform .3s,box-shadow .3s;cursor:pointer;text-decoration:none;color:#fff;display:block}
+.game:hover{transform:translateY(-8px);box-shadow:0 16px 40px rgba(0,0,0,0.4)}
+.game .icon{font-size:52px;margin-bottom:16px}
+.game h2{font-size:20px;margin-bottom:8px}
+.game .tag{display:inline-block;padding:3px 12px;border-radius:20px;font-size:11px;font-weight:600;margin-bottom:12px}
+.tag-g{background:rgba(0,230,118,0.15);color:#00e676}
+.tag-r{background:rgba(255,82,82,0.15);color:#ff5252}
+.tag-b{background:rgba(58,123,213,0.15);color:#3a7bd5}
+.game p{color:rgba(255,255,255,0.45);font-size:13px;line-height:1.7}
+.game .arrow{display:inline-block;margin-top:16px;padding:8px 28px;border-radius:10px;font-size:13px;font-weight:600;color:#fff}
+.g1 .arrow{background:linear-gradient(135deg,#00b09b,#96c93d)}
+.g2 .arrow{background:linear-gradient(135deg,#e94560,#c23152)}
+.g3 .arrow{background:linear-gradient(135deg,#3a7bd5,#00d2ff)}
+.info{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:32px;margin-bottom:36px}
+.info h3{font-size:18px;margin-bottom:16px;text-align:center;color:rgba(255,255,255,0.8)}
+.info table{width:100%;border-collapse:collapse;font-size:13px}
+.info th{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.5);font-weight:600}
+.info td{padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.05);color:rgba(255,255,255,0.7)}
+.info td:first-child{font-weight:600;color:#ffd200}
+.tips{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:32px;margin-bottom:36px}
+.tips h3{font-size:18px;margin-bottom:16px;text-align:center;color:rgba(255,255,255,0.8)}
+.tips p{font-size:14px;color:rgba(255,255,255,0.55);line-height:2;text-align:center}
+.tips .more{display:inline-block;margin-top:16px;padding:8px 24px;border-radius:10px;font-size:12px;font-weight:600;color:#ffd200;border:1px solid rgba(255,215,0,0.3);text-decoration:none;transition:all .2s}
+.tips .more:hover{background:rgba(255,215,0,0.1);border-color:#ffd200}
+footer{text-align:center;padding:20px;color:rgba(255,255,255,0.2);font-size:12px}
+@media(max-width:700px){.games{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <h1>兩位數加減乘除遊戲</h1>
+    <p>三款不同玩法的數學練習遊戲<br>從打字練習到限時挑戰，全面提升計算能力</p>
+    <div class="id">幼保三丙-81410333</div>
+  </div>
+  <div class="games">
+    <a class="game g1" href="game1.html">
+      <div class="icon">✍️</div>
+      <h2>數學小天才</h2>
+      <span class="tag tag-g">打字練習</span>
+      <p>看題目鍵入答案，鍛鍊心算與打字速度</p>
+      <span class="arrow">開始遊戲</span>
+    </a>
+    <a class="game g2" href="game2.html">
+      <div class="icon">⏱️</div>
+      <h2>極速挑戰</h2>
+      <span class="tag tag-r">限時 60 秒</span>
+      <p>倒數計時搶分賽，挑戰極限反應速度</p>
+      <span class="arrow">開始遊戲</span>
+    </a>
+    <a class="game g3" href="game3.html">
+      <div class="icon">🎯</div>
+      <h2>數學大對決</h2>
+      <span class="tag tag-b">選擇題</span>
+      <p>四選一點擊作答，難度隨等級自動提升</p>
+      <span class="arrow">開始遊戲</span>
+    </a>
+  </div>
+  <div class="info">
+    <h3>題目範圍</h3>
+    <table>
+      <tr><th>運算</th><th>說明</th></tr>
+      <tr><td>＋ 加法</td><td>兩個兩位數相加（10 ~ 99）</td></tr>
+      <tr><td>－ 減法</td><td>被減數 15 ~ 99，減數不超過被減數</td></tr>
+      <tr><td>× 乘法</td><td>兩位數 × 個位數（2 ~ 9）</td></tr>
+      <tr><td>÷ 除法</td><td>除數 2 ~ 9，商為兩位數（整除）</td></tr>
+    </table>
+  </div>
+  <div class="tips">
+    <h3>學習心得</h3>
+    <p>這堂「AI工具應用與課程製作」的培訓，翻轉了我對傳統教學設計的認知。透過實作 ChatGPT、Gamma 等 AI 工具，我體會到科技賦能的强大。掌握提示詞技巧後，AI 能快速生成課程地圖與互動遊戲，大幅降低時間成本。AI 不會取代講師，但先學會使用 AI 的講師，將會取代原地踏步的人。</p>
+    <a class="more" href="心得網頁.html">閱讀完整心得</a>
+  </div>
+  <footer>幼保三丙-81410333 · 兩位數加減乘除遊戲</footer>
+</div>
+</body>
+</html>
